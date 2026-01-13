@@ -9,7 +9,7 @@ This module adds an SD Card socket directly to the Teensy's bottom side pads:
  * applying a perpendicular force to the protruding module might rip off the SDIO pads and damage the Teensy  
  * not all USB micro plugs will fit, look for flat ones  
 
-If the Teensy is mounted inside an enclosure with limited access to the SD card and the USB Host will not be needed this solution miight be a good alternative.  
+If the Teensy is mounted inside an enclosure with limited access to the SD card and the USB Host will not be needed this solution might be a good alternative.  
 
 ![Teensy4.0 4 bit SDIO module](img/t40_sd_3.jpg) 
 
@@ -25,7 +25,7 @@ The pad spacing and hole diameter + annular ring sizes combined with PCB manufac
 3. Put mode flux on the pads and with a small amount of solder melt the two opposite ground pads.
 4. Repeat the process for all the remaining pads. Don't forget about adding flux while doing it. 
 5. Check for any shorts using a continuity tester.
-6. Remember the exceess amount of flux? Now it's time to clean it off.  
+6. Remember the excess amount of flux? Now it's time to clean it off.  
 
 ## Project  
 Project is created using KiCad 8, design files, PDF schematic and zipped Gerber files are available in this repository.  
